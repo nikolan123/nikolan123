@@ -5,22 +5,22 @@ I am Niko.
 #### You can play minesweeper by clicking the mines below
 
 [//]: # (GAME START)
-- Status: Game in progress.
-- Moves: 8
+- Status: Mine exploded :(
+- Moves: 9
 - Reset: [New Game](https://minesweeperreadme.nikolan.net/reset)
 
 | | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|
-|A|1|[⬜](https://minesweeperreadme.nikolan.net/move?x=1&y=0)|[⬜](https://minesweeperreadme.nikolan.net/move?x=2&y=0)|1|[⬜](https://minesweeperreadme.nikolan.net/move?x=4&y=0)|[⬜](https://minesweeperreadme.nikolan.net/move?x=5&y=0)|[⬜](https://minesweeperreadme.nikolan.net/move?x=6&y=0)|[⬜](https://minesweeperreadme.nikolan.net/move?x=7&y=0)|
-|B|[⬜](https://minesweeperreadme.nikolan.net/move?x=0&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=1&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=2&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=3&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=4&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=5&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=6&y=1)|[⬜](https://minesweeperreadme.nikolan.net/move?x=7&y=1)|
-|C|[⬜](https://minesweeperreadme.nikolan.net/move?x=0&y=2)|2|[⬜](https://minesweeperreadme.nikolan.net/move?x=2&y=2)|[⬜](https://minesweeperreadme.nikolan.net/move?x=3&y=2)|[⬜](https://minesweeperreadme.nikolan.net/move?x=4&y=2)|2|[⬜](https://minesweeperreadme.nikolan.net/move?x=6&y=2)|[⬜](https://minesweeperreadme.nikolan.net/move?x=7&y=2)|
-|D|[⬜](https://minesweeperreadme.nikolan.net/move?x=0&y=3)|[⬜](https://minesweeperreadme.nikolan.net/move?x=1&y=3)|[⬜](https://minesweeperreadme.nikolan.net/move?x=2&y=3)|2|[⬜](https://minesweeperreadme.nikolan.net/move?x=4&y=3)|1|[⬜](https://minesweeperreadme.nikolan.net/move?x=6&y=3)|[⬜](https://minesweeperreadme.nikolan.net/move?x=7&y=3)|
-|E|[⬜](https://minesweeperreadme.nikolan.net/move?x=0&y=4)|[⬜](https://minesweeperreadme.nikolan.net/move?x=1&y=4)|[⬜](https://minesweeperreadme.nikolan.net/move?x=2&y=4)|3|1|2|[⬜](https://minesweeperreadme.nikolan.net/move?x=6&y=4)|[⬜](https://minesweeperreadme.nikolan.net/move?x=7&y=4)|
-|F|1|3|[⬜](https://minesweeperreadme.nikolan.net/move?x=2&y=5)|2|🟦|1|[⬜](https://minesweeperreadme.nikolan.net/move?x=6&y=5)|[⬜](https://minesweeperreadme.nikolan.net/move?x=7&y=5)|
+|A|1|⬛|⬛|1|⬛|⬛|⬛|⬛|
+|B|⬛|💣|⬛|⬛|💣|⬛|⬛|⬛|
+|C|💣|2|⬛|⬛|⬛|2|⬛|⬛|
+|D|⬛|⬛|⬛|2|💣|1|⬛|💣|
+|E|💣|⬛|💥|3|1|2|⬛|💣|
+|F|1|3|💣|2|🟦|1|💣|⬛|
 |G|🟦|1|1|1|🟦|1|1|1|
 |H|🟦|🟦|🟦|🟦|🟦|🟦|🟦|🟦|
 
-<!-- GAME_STATE: eyJleHBsb2RlZCI6bnVsbCwiZ2FtZV9vdmVyIjpmYWxzZSwibWluZV9wb3NpdGlvbnMiOlsiMCwyIiwiMCw0IiwiMSwxIiwiMiw0IiwiMiw1IiwiNCwxIiwiNCwzIiwiNiw1IiwiNywzIiwiNyw0Il0sIm1pbmVzIjoxMCwibW92ZXMiOjgsInJldmVhbGVkIjpbIjAsMCIsIjAsNSIsIjAsNiIsIjAsNyIsIjEsMiIsIjEsNSIsIjEsNiIsIjEsNyIsIjIsNiIsIjIsNyIsIjMsMCIsIjMsMyIsIjMsNCIsIjMsNSIsIjMsNiIsIjMsNyIsIjQsNCIsIjQsNSIsIjQsNiIsIjQsNyIsIjUsMiIsIjUsMyIsIjUsNCIsIjUsNSIsIjUsNiIsIjUsNyIsIjYsNiIsIjYsNyIsIjcsNiIsIjcsNyJdLCJzaXplIjo4fQ== -->
+<!-- GAME_STATE: eyJleHBsb2RlZCI6IjIsNCIsImdhbWVfb3ZlciI6dHJ1ZSwibWluZV9wb3NpdGlvbnMiOlsiMCwyIiwiMCw0IiwiMSwxIiwiMiw0IiwiMiw1IiwiNCwxIiwiNCwzIiwiNiw1IiwiNywzIiwiNyw0Il0sIm1pbmVzIjoxMCwibW92ZXMiOjksInJldmVhbGVkIjpbIjAsMCIsIjAsNSIsIjAsNiIsIjAsNyIsIjEsMiIsIjEsNSIsIjEsNiIsIjEsNyIsIjIsNiIsIjIsNyIsIjMsMCIsIjMsMyIsIjMsNCIsIjMsNSIsIjMsNiIsIjMsNyIsIjQsNCIsIjQsNSIsIjQsNiIsIjQsNyIsIjUsMiIsIjUsMyIsIjUsNCIsIjUsNSIsIjUsNiIsIjUsNyIsIjYsNiIsIjYsNyIsIjcsNiIsIjcsNyJdLCJzaXplIjo4fQ== -->
 [//]: # (GAME END)
 
 Game didn't update? Try refreshing this page.
